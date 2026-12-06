@@ -1,0 +1,802 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AURA BY BIZZ | Online Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- AURA BY BIZZ LOADING SCREEN -->
+<div id="loading-screen">
+       <h1>AURA BY BIZZ</h1>
+       <p>Your little world of beauty</p>
+       <div class="loading-spinner"></div>
+       </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">AURA BY BIZZ ♡</h2>
+
+            <button class="menu-toggle" id="menu-toggle">
+    ☰
+</button>
+
+<div class="nav-links" id="nav-links">
+    <a href="#home">Home</a>
+    <a href="#products">Shop</a>
+     <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQs</a>
+    <a href="#about">About</a>
+</div>
+
+            <button class="cart-button">
+                🛍️ Cart (0)
+            </button>
+        </nav>
+
+<button class="floating-cart" onclick="document.querySelector('#cart-section').scrollIntoView({behavior: 'smooth'})">
+    🛍️
+    <span>View Cart</span>
+</button>
+
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+        <p class="welcome-text">WELCOME TO AURA BY BIZZ</p>
+
+        <h1>Your Little Corner<br>
+            of Pretty Things
+        </h1>
+
+        <p class="hero-description">
+            Girly Accessories • Daily Essentials<br>
+            at Affordable Prices
+        </p>
+
+        <a href="#products" class="shop-button">
+            SHOP NOW ♡
+        </a>
+    </section>
+
+    <!-- Products Section -->
+    
+<section class="products" id="products">
+
+    <h2>Our Pretty Collection</h2>
+    <p class="section-description">
+        Find something beautiful for yourself ♡
+    </p>
+
+    <!-- Category Navigation -->
+    <div class="product-search">
+    <input
+        type="text"
+        id="search-input"
+        placeholder="🔍 Search for bags, skincare, jewellery..."
+    >
+</div>
+<p id="no-products" style="display: none; text-align: center; color: #e91e63; margin: 25px;">
+    No products found. Try another search! 💗
+</p>
+
+<div class="category-nav">
+    <button class="category-btn active" data-category="All">All</button>
+    <button class="category-btn" data-category="Bags">Bags</button>
+    <button class="category-btn" data-category="Footwears">Footwears</button>
+    <button class="category-btn" data-category="Skincare">Skincare</button>
+    <button class="category-btn" data-category="Jewelries">Jewelries</button>
+    <button class="category-btn" data-category="Clothes">Clothes</button>
+</div>
+
+    <!-- Product Cards -->
+    <div class="product-container">
+
+     <!-- Product 1 -->
+<div class="product-card" data-category="Bags">
+    <div class="product-image">
+        <img src="images/bag1.jpg" alt="Pretty handbag">
+    </div>
+
+    <h3>Pretty Handbag</h3>
+
+    <p class="price">₦23,000</p>
+
+    <div class="colour-quantities">
+        <p class="option-label">Choose colours:</p>
+
+        <div class="colour-row">
+            <label>Pink</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Pink">
+        </div>
+
+        <div class="colour-row">
+            <label>White</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="White">
+        </div>
+
+        <div class="colour-row">
+            <label>Black</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Black">
+        </div>
+
+        <div class="colour-row">
+            <label>Burgundy</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Burgundy">
+        </div>
+    </div>
+
+    <button class="add-button">Add to Cart</button>
+</div>
+       <!-- Product 2 -->
+<div class="product-card" data-category="Jewelries" data-stock="out">
+    <div class="product-image">
+        <img src="images/jewelry30.jpg" alt="Wristwatch">
+        <span class="out-of-stock-badge">OUT OF STOCK</span>
+    </div>
+
+    <h3>Luxury Hublot-Style Stainless Steel Wristwatch</h3>
+
+    <p class="price">₦20,000</p>
+
+    <div class="colour-quantities">
+        <p class="option-label">Choose your variation:</p>
+
+        <div class="colour-row">
+            <label>Silver-Black</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Silver-Black">
+        </div>
+
+        <div class="colour-row">
+            <label>Silver-Silver</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Silver-Silver">
+        </div>
+
+        <div class="colour-row">
+            <label>Silver-Green</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Silver-Green">
+        </div>
+
+        <div class="colour-row">
+            <label>Silver-Blue</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Silver-Blue">
+        </div>
+
+        <div class="colour-row">
+            <label>Black-Black</label>
+            <input type="number" min="0" value="0"
+                class="colour-quantity" data-colour="Black-Black">
+        </div>
+    </div>
+
+    <button class="add-button" disabled>Out of Stock</button>
+</div>
+  <!-- Product 3 -->
+<div class="product-card" data-category="Jewelries" data-stock="out">
+    <div class="product-image">
+        <img src="images/jewelry31.jpg" alt="Cute watch">
+        <span class="out-of-stock-badge">OUT OF STOCK</span>
+    </div>
+
+    <h3>Elegant Heart-Shaped Gold-Tone Wristwatch with Pink Leather Strap.</h3>
+
+    <p class="price">₦20,000</p>
+
+    <select class="product-colour">
+        <option>Pink</option>
+    </select>
+
+    <input type="number" min="1" value="1" class="product-quantity">
+
+    <button class="add-button" disabled>Out of Stock</button>
+</div>
+
+<!-- Product 4 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry1.jpg" alt="Bracelet">
+    </div>
+    <h3>Elegant Gold-Tone Clover Hand Chain Bracelet with Black Stone Accents</h3>
+    <p class="price">₦6,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 5 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry2.jpg" alt="Necklace">
+    </div>
+    <h3>Elegant Gold-Tone Clover Necklace with Black Stone Accents</h3>
+    <p class="price">₦5,500</p>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 6 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry3.jpg" alt="Wristwatch">
+    </div>
+    <h3>A square-faced Jiali quartz watch with Roman numerals and a linked metal bracelet</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Yellow Gold</option>
+        <option>Rose Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 7 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry4.jpg" alt="Necklace">
+    </div>
+    <h3>A round-faced Matturi quartz watch with bar hour markers and a ribbed rubber strap</h3>
+    <p class="price">₦35,000</p>
+    <select class="product-colour">
+        <option>Burgundy</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 8 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry5.jpg" alt="Necklace">
+    </div>
+    <h3>A floral vine necklace set with matching drop earrings featuring teardrop pendants and sparkling stones.</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Purple</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 9 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry6.jpg" alt="Necklace">
+    </div>
+    <h3>A double-layer floral cluster necklace set with matching long drop earrings and a bracelet</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Green</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 10 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry7.jpg" alt="Bracelet">
+    </div>
+    <h3>A double-layer floral cluster necklace set with matching long drop earrings and a bracelet</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Red</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 11 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry8.jpg" alt="Bracelet">
+    </div>
+    <h3>A delicate bar-pendant necklace set with matching stud earrings and a ring, featuring a dangling drop chain</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 12 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry9.jpg" alt="Necklace set">
+    </div>
+    <h3>A boxed watch gift set with a patterned dial watch, two bracelets, a Y-drop necklace and matching earrings</h3>
+    <p class="price">₦25,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 13 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry10.jpg" alt="Wristwatch">
+    </div>
+    <h3>A triangular-faced squartz watch with oval stone set bracelet links</h3>
+    <p class="price">₦10,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 14 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry11.jpg" alt="Trouser chain">
+    </div>
+    <h3>A layered pants chain with ship wheel charm and a skull pendant</h3>
+    <p class="price">₦13,000</p>
+    <select class="product-colour">
+        <option>Silver</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 15 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry12.jpg" alt="Bracelet">
+    </div>
+    <h3>An oval faced Eiyina quartz watch with a twisted link bracelet set with oval gemstones</h3>
+    <p class="price">₦10,000</p>
+    <select class="product-colour">
+        <option>Silver</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 16 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry13.jpg" alt="Wristwatch">
+    </div>
+    <h3>A round faced Matturi quartz watch with bar hour markers and a ribbed rubber strap</h3>
+    <p class="price">₦35,000</p>
+    <select class="product-colour">
+        <option>Green</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 17 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry14.jpg" alt="Necklace set">
+    </div>
+    <h3>An oval-faced quartz watch gift set with a bangle, teardrop bracelet, necklace and matching earrings</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 18 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry15.jpg" alt="Bracelet">
+    </div>
+    <h3>A Square-Faced Elegance quartz watch with a crystal-studded link bracelet</h3>
+    <p class="price">₦10,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 19 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry6.jpg" alt="Bracelet">
+    </div>
+    <h3>A sparkling bow choker necklace with twisted ribbon links and a teardrop pearl pendant</h3>
+    <p class="price">₦12,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 20 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry17.jpg" alt="Necklace set">
+    </div>
+    <h3>An oval-faced Rebirth watch set with a braided Hclasp bracelet and layered pendant necklace in a gift box</h3>
+    <p class="price">₦25,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 21 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry18.jpg" alt="Luxury Women's Watches">
+    </div>
+    <h3>Luxury Women's Wristwatch Collection</h3>
+    <p class="price">₦20,000</p>
+
+    <div class="watch-variation">
+        <label>Design:</label>
+        <select class="watch-design">
+            <option>Round</option>
+            <option>Oval</option>
+            <option>Square</option>
+            <option>Other</option>
+        </select>
+
+        <label>Colour:</label>
+        <select class="watch-colour">
+            <option>Gold</option>
+            <option>Silver</option>
+            <option>Blue</option>
+            <option>Two-tone</option>
+        </select>
+    </div>
+
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 22 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry19.jpg" alt="Necklace set">
+    </div>
+    <h3>A dainty X-pendant necklace with a drop bar, matching X stud earrings, and a coordinating X ring</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 23 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry20.jpg" alt="Necklace">
+    </div>
+    <h3>A double-layered pearl necklace with interlocking CC charms</h3>
+    <p class="price">₦12,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 24 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry21.jpg" alt="Necklace set">
+    </div>
+    <h3>A sparkling bow-pendant necklace with matching bow stud earrings</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 25 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry22.jpg" alt="Necklace">
+    </div>
+    <h3>A bold statement necklace with large oval cabochon stones in ornate scalloped settings</h3>
+    <p class="price">₦13,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 26 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry23.jpg" alt="Necklace set">
+    </div>
+    <h3>A delicate chain necklace with oval link charms and a toggle clasp.</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 27 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry24.jpg" alt="Necklace set">
+    </div>
+    <h3>A sparkling floral necklace with matching flower stud earrings.</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Pink</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 28 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry25.jpg" alt="Necklace">
+    </div>
+    <h3>A bold statement choker with large oval cabochon stones and pearl accents, paired with matching cluster earrings.</h3>
+    <p class="price">₦16,500</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 29 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry26.jpg" alt="Necklace">
+    </div>
+    <h3>A tiny hand chain with a bow design</h3>
+    <p class="price">₦3,500</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 30 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry27.jpg" alt="Wristwatch">
+    </div>
+    <h3>A round-faced elegant ladies watch with a tiny metal strap</h3>
+    <p class="price">₦10,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 31 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry28.jpg" alt="Necklace">
+    </div>
+    <h3>A beautiful necklace with tiny gemstones design</h3>
+    <p class="price">₦10,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+<!-- Product 32 -->
+<div class="product-card" data-category="Jewelries">
+    <div class="product-image">
+        <img src="images/jewelry29.jpg" alt="Necklace set">
+    </div>
+    <h3>A dainty O-pendant necklace with a drop bar, matching O stud earrings, and a coordinating O ring</h3>
+    <p class="price">₦15,000</p>
+    <select class="product-colour">
+        <option>Gold</option>
+    </select>
+    <input type="number" min="1" value="1" class="product-quantity">
+    <button class="add-button">Add to Cart</button>
+</div>
+
+
+
+    
+
+
+
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+<div class="cart-section" id="cart-section">
+    <h2>Your Shopping Cart 🛍️</h2>
+
+    <div id="cart-items">
+        <p>Your cart is currently empty.</p>
+    </div>
+
+    <h3 id="cart-total">Total: ₦0</h3>
+<button id="clear-cart" class="clear-cart">
+    Clear Cart
+</button>
+<button class="continue-shopping" onclick="document.querySelector('#products').scrollIntoView({behavior: 'smooth'})">
+    ← Continue Shopping
+</button>
+
+    <button id="checkout-button" class="add-button">
+<div class="customer-details">
+    <h3>Customer Details 💗</h3>
+
+    <input type="text" id="customer-name"
+        placeholder="Your Full Name" required>
+
+    <input type="tel" id="customer-phone"
+        placeholder="Your Phone Number" required>
+
+    <textarea id="customer-address"
+        placeholder="Your Delivery Address" required></textarea>
+</div>
+        Order on WhatsApp
+    </button>
+</div>
+
+<!-- Customer Reviews -->
+<section class="reviews" id="reviews">
+    <h2>What Our Customers Say 💗</h2>
+
+    <div class="review-container">
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"Beautiful products and lovely service!"</p>
+            <strong>Happy Customer</strong>
+        </div>
+
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"I love my purchase. Definitely shopping again!"</p>
+            <strong>Happy Customer</strong>
+        </div>
+
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"Affordable, cute and worth every penny!"</p>
+            <strong>Happy Customer</strong>
+        </div>
+    </div>
+</section>
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+    <h2>Frequently Asked Questions 💗</h2>
+
+    <details>
+        <summary>How do I place an order?</summary>
+        <p>Add your favourite products to your cart and click Order on WhatsApp.</p>
+    </details>
+
+    <details>
+        <summary>Can I choose product colours?</summary>
+        <p>Yes! Where colour options are available, select your preferred colour.</p>
+    </details>
+
+    <details>
+        <summary>How can I confirm delivery details?</summary>
+        <p>Contact us on WhatsApp for delivery information.</p>
+    </details>
+</section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About AURA BY BIZZ</h2>
+
+        <p>
+            Your favourite destination for girly accessories,
+            daily essentials and pretty little things.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>AURA BY BIZZ ♡</p>
+        <p>Stay Cute. Shop Aura.</p>
+
+<div class="developer-credit">
+    <p>Website Designed & Developed by <strong>SAMVERSE</strong></p>
+    <p>Need a website? <a href="https://wa.me/2349072788327" target="_blank">Contact me on WhatsApp</a></p>
+</div>
+    </footer>
+<button id="back-to-top"
+    title="Back to Top"
+    onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑
+</button>
+
+<a href="https://wa.me/2349169680106"
+   class="whatsapp-float"
+   target="_blank">
+    💬 WhatsApp Us
+</a>
+
+
+
+<!-- Quick View Modal -->
+<div id="quick-view-modal" class="quick-view-modal">
+    <div class="quick-view-content">
+
+        <button id="close-quick-view" class="close-quick-view">×</button>
+
+        <div class="quick-view-image">
+            <img id="quick-view-image" src="" alt="Product">
+        </div>
+
+        <h2 id="quick-view-name"></h2>
+
+        <p id="quick-view-price" class="price"></p>
+
+        <p id="quick-view-description"></p>
+
+        <div id="quick-view-options"></div>
+
+        <div class="quantity-selector" id="quick-view-quantity-section">
+    <label for="quick-view-quantity">Quantity</label>
+
+    <div class="quantity-controls">
+        <button type="button" id="quantity-minus">−</button>
+
+        <input
+            type="number"
+            id="quick-view-quantity"
+            min="1"
+            value="1"
+        >
+
+        <button type="button" id="quantity-plus">+</button>
+    </div>
+</div>
+
+        <button id="quick-view-add" class="add-button">
+            Add to Cart
+        </button>
+
+    </div>
+</div>
+<script src="script.js"></script>
+
+
+</body>
+</html>
