@@ -393,12 +393,6 @@ if (colours) {
 });
 
 closeQuickView.addEventListener("click", () => {
- const isOutOfStock = card.dataset.stock === "out";
-
-quickViewAdd.disabled = isOutOfStock;
-quickViewAdd.textContent = isOutOfStock
-    ? "Out of Stock"
-    : "Add to Cart";  
 
  quickViewModal.style.display = "none";
 });
